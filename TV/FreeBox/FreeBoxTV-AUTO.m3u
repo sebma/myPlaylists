@@ -15,6 +15,8 @@ rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=226
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=677
 #EXTINF:0,13 - BFM TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=400
+#EXTINF:0,14 - CNews (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=679
 #EXTINF:0,16 - franceinfo (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1173
 #EXTINF:0,17 - CStar (auto)
@@ -23,7 +25,7 @@ rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=678
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1751
 #EXTINF:0,19 - NOVO19 (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1797
-#EXTINF:0,21 - L'Equipe (auto)
+#EXTINF:0,21 - La chaîne L'Equipe (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=994
 #EXTINF:0,23 - RMC Story (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=996
@@ -31,473 +33,433 @@ rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=996
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=997
 #EXTINF:0,25 - RMC Life (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=998
+#EXTINF:0,27 - TV5 Monde (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=206
+#EXTINF:0,28 - Paris Première (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=213
 #EXTINF:0,29 - RTL9 (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=210
-#EXTINF:0,51 - AB1 (auto)
+#EXTINF:0,52 - AB1 (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=211
-#EXTINF:0,57 - Warner TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1614
-#EXTINF:0,64 - TLC (auto)
+#EXTINF:0,53 - Téva (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=404
+#EXTINF:0,55 - TLC (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1615
-#EXTINF:0,65 - Discovery Investigation (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1619
-#EXTINF:0,66 - Discovery Channel (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1620
-#EXTINF:0,70 - TV5 Monde (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=206
-#EXTINF:0,71 - 13ème Rue (auto)
+#EXTINF:0,136 - AB1 (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=211
+#EXTINF:0,147 - 13ème Rue (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1655
-#EXTINF:0,72 - SYFY (auto)
+#EXTINF:0,148 - SciFi (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1656
-#EXTINF:0,73 - E! (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1657
-#EXTINF:0,82 - Warner TV Next (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1163
-#EXTINF:0,87 - MCM (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=621
-#EXTINF:0,90 - Mangas (auto)
+#EXTINF:0,153 - Mangas (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=253
-#EXTINF:0,91 - MGG TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1309
-#EXTINF:0,94 - GONG (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1045
-#EXTINF:0,95 - GONG MAX (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=813
-#EXTINF:0,97 - Comedy Central (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1318
-#EXTINF:0,119 - Eurochannel (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=959
-#EXTINF:0,121 - Action (auto)
+#EXTINF:0,170 - Warner TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1614
+#EXTINF:0,171 - Warner TV Next (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1163
+#EXTINF:0,174 - Action (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=242
-#EXTINF:0,124 - FilmBox Arthouse (auto)
+#EXTINF:0,176 - FilmBox+ Festival (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1622
-#EXTINF:0,125 - Ciné Nanar+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1681
-#EXTINF:0,126 - Ciné Western+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1682
-#EXTINF:0,127 - Emotion'L+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1683
-#EXTINF:0,128 - Fréquence Novelas+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1684
-#EXTINF:0,129 - Scream'IN+ (auto)
+#EXTINF:0,177 - Eurochannel (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=959
+#EXTINF:0,179 - Scream'IN+ (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1685
-#EXTINF:0,148 - DreamWorks (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1654
-#EXTINF:0,153 - TV Pitchoun (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1371
-#EXTINF:0,154 - Pitchoun Kids Music (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1577
-#EXTINF:0,157 - Duck TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1616
-#EXTINF:0,160 - BFM 2 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1699
-#EXTINF:0,161 - BFM Business (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=897
-#EXTINF:0,163 - B Smart (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1427
-#EXTINF:0,164 - Euronews (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=205
-#EXTINF:0,165 - Le Média TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1649
-#EXTINF:0,166 - France 24 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=739
-#EXTINF:0,170 - W-Sport (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1652
-#EXTINF:0,171 - Gametoon (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1623
-#EXTINF:0,173 - eClutch Live (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1736
-#EXTINF:0,175 - Cheval TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1528
-#EXTINF:0,176 - Equidia (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=212
-#EXTINF:0,177 - Horse TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1503
-#EXTINF:0,178 - TRACE Sport Stars (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=965
-#EXTINF:0,179 - AfterFoot TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1742
-#EXTINF:0,180 - Automoto (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=222
-#EXTINF:0,182 - Motorvision (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1127
-#EXTINF:0,183 - Nautical Channel (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=255
-#EXTINF:0,187 - Journal du Golf (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1569
-#EXTINF:0,189 - Padel Time TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1669
-#EXTINF:0,190 - Sport en France (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1370
-#EXTINF:0,191 - Fuel TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1504
-#EXTINF:0,192 - FastnFunBox (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1624
-#EXTINF:0,198 - FightBox (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1625
-#EXTINF:0,202 - Crime District (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1314
-#EXTINF:0,203 - Le Figaro TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1698
-#EXTINF:0,205 - Histoire TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=235
-#EXTINF:0,206 - Toute l'Histoire (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=250
-#EXTINF:0,207 - Science & Vie TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=251
-#EXTINF:0,208 - Animaux (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=248
-#EXTINF:0,209 - Trek (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=252
-#EXTINF:0,210 - Imearth (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1538
-#EXTINF:0,211 - Souvenirs from Earth (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=710
-#EXTINF:0,212 - Trotters TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1645
-#EXTINF:0,216 - Chasse & Pêche (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=249
-#EXTINF:0,218 - Telesud (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1494
-#EXTINF:0,219 - Tahiti Nui (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1297
-#EXTINF:0,220 - L'Esprit Sorcier TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1568
-#EXTINF:0,221 - DocuBox (auto)
+#EXTINF:0,180 - Emotion'L+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1683
+#EXTINF:0,181 - Ciné Nanar+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1681
+#EXTINF:0,182 - Ciné Western+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1682
+#EXTINF:0,183 - Fréquence Novelas+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1684
+#EXTINF:0,185 - DocuBox (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1626
-#EXTINF:0,231 - Tech & Co (auto)
+#EXTINF:0,201 - Equidia (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=212
+#EXTINF:0,202 - Sport en France (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1370
+#EXTINF:0,203 - Journal du Golf (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1569
+#EXTINF:0,229 - W-Sport (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1652
+#EXTINF:0,230 - Automoto (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=222
+#EXTINF:0,275 - Fuel TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1504
+#EXTINF:0,276 - Horse TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1503
+#EXTINF:0,277 - eClutch Live (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1736
+#EXTINF:0,278 - Motorvision (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1127
+#EXTINF:0,279 - Nautical Channel (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=255
+#EXTINF:0,280 - Padel Time TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1669
+#EXTINF:0,288 - FightBox (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1625
+#EXTINF:0,289 - FastnFunBox (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1624
+#EXTINF:0,291 - Cheval TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1528
+#EXTINF:0,373 - DreamWorks (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1654
+#EXTINF:0,375 - TV Pitchoun (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1371
+#EXTINF:0,376 - Pitchoun Kids Music (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1577
+#EXTINF:0,377 - ducktv (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1616
+#EXTINF:0,431 - Tech & Co (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1424
-#EXTINF:0,232 - Auto Plus TV (auto)
+#EXTINF:0,436 - Auto Plus TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1492
-#EXTINF:0,234 - Marmiton TV (auto)
+#EXTINF:0,437 - Marmiton TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1459
-#EXTINF:0,237 - Luxe.TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=460
-#EXTINF:0,239 - Top Santé TV (auto)
+#EXTINF:0,438 - Doctissimo TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1461
-#EXTINF:0,240 - Maison & Travaux TV (auto)
+#EXTINF:0,439 - Maison & Travaux TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1541
-#EXTINF:0,241 - Fashion TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=221
-#EXTINF:0,244 - Lucky Jack (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=891
-#EXTINF:0,248 - EVTV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1675
-#EXTINF:0,249 - EMCI TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1711
-#EXTINF:0,255 - Sqool TV (auto)
+#EXTINF:0,476 - Imearth (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1538
+#EXTINF:0,479 - Sqool TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1542
-#EXTINF:0,256 - English Club TV (auto)
+#EXTINF:0,480 - EMCI TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1711
+#EXTINF:0,481 - EVTV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1675
+#EXTINF:0,521 - Souvenirs from Earth (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=710
+#EXTINF:0,522 - Fashion TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=221
+#EXTINF:0,523 - Luxe.TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=460
+#EXTINF:0,525 - Lucky Jack (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=891
+#EXTINF:0,527 - GONG (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1045
+#EXTINF:0,529 - MGG TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1309
+#EXTINF:0,530 - Comedy Central (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1318
+#EXTINF:0,531 - TLC (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1615
+#EXTINF:0,532 - Vasco (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1568
+#EXTINF:0,533 - Trotters TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1645
+#EXTINF:0,551 - Histoire TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=235
+#EXTINF:0,553 - Toute l'Histoire (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=250
+#EXTINF:0,554 - Bravo (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1657
+#EXTINF:0,556 - Discovery Channel (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1620
+#EXTINF:0,557 - Discovery Investigation (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1619
+#EXTINF:0,559 - Crime District (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1314
+#EXTINF:0,560 - Science & Vie TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=251
+#EXTINF:0,561 - Chasse & Pêche (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=249
+#EXTINF:0,562 - Trek (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=252
+#EXTINF:0,563 - Animaux (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=248
+#EXTINF:0,567 - TRACE Sport Stars (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=965
+#EXTINF:0,568 - Gametoon (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1623
+#EXTINF:0,569 - GONG MAX (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=813
+#EXTINF:0,571 - English Club TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1082
-#EXTINF:0,261 - RFM TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=623
-#EXTINF:0,263 - Mezzo (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=265
-#EXTINF:0,264 - Mezzo Live (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=858
-#EXTINF:0,266 - Stingray Classica (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=820
-#EXTINF:0,271 - MCM TOP (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=622
-#EXTINF:0,274 - Clubbing TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=767
-#EXTINF:0,275 - 360 TuneBox (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1627
-#EXTINF:0,284 - Generations TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1305
-#EXTINF:0,285 - TRACE Urban (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=228
-#EXTINF:0,286 - TRACE Caribbean (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=769
-#EXTINF:0,290 - TRACE Gospel (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1136
-#EXTINF:0,293 - TRACE Vanilla (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1634
-#EXTINF:0,294 - TRACE Latina (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1635
-#EXTINF:0,295 - BBlack Africa (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1582
-#EXTINF:0,296 - BBlack Caribbean (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1583
-#EXTINF:0,297 - Madras FM TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1637
-#EXTINF:0,298 - Vibes TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1636
-#EXTINF:0,301 - France 3 national (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=258
-#EXTINF:0,302 - France 3 Alpes (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=283
-#EXTINF:0,303 - France 3 Alsace (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=280
-#EXTINF:0,304 - France 3 Aquitaine (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=284
-#EXTINF:0,305 - France 3 Auvergne (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=285
-#EXTINF:0,306 - France 3 Basse-Normandie (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=298
-#EXTINF:0,307 - France 3 Bourgogne (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=279
-#EXTINF:0,308 - France 3 Bretagne (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=286
-#EXTINF:0,309 - France 3 Centre (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=287
-#EXTINF:0,310 - France 3 Champagne-Ardenne (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=288
-#EXTINF:0,311 - France 3 Corse Via Stella (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=289
-#EXTINF:0,312 - France 3 Côte-d'Azur (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=290
-#EXTINF:0,313 - France 3 Franche-Comté (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=291
-#EXTINF:0,314 - France 3 Haute-Normandie (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=297
-#EXTINF:0,315 - France 3 Languedoc-Roussillon (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=292
-#EXTINF:0,316 - France 3 Limousin (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=293
-#EXTINF:0,317 - France 3 Lorraine (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=294
-#EXTINF:0,318 - France 3 Midi Pyrénées (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=295
-#EXTINF:0,319 - France 3 Nord Pas-de-Calais (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=296
-#EXTINF:0,320 - France 3 Paris Ile-de-France (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=257
-#EXTINF:0,321 - France 3 Pays de Loire (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=299
-#EXTINF:0,322 - France 3 Picardie (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=300
-#EXTINF:0,323 - France 3 Poitou-Charentes (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=301
-#EXTINF:0,324 - France 3 Provence-Alpes (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=302
-#EXTINF:0,325 - France 3 Rhône-Alpes (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=303
-#EXTINF:0,326 - France 3 NoA (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1315
-#EXTINF:0,329 - BFM Grand Lille (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=826
-#EXTINF:0,330 - BFM Grand Littoral (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1302
-#EXTINF:0,331 - BFM Marseille Provence (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1499
-#EXTINF:0,332 - BFM Nice Côte d'Azur (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1501
-#EXTINF:0,333 - BFM Toulon Var (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1500
-#EXTINF:0,334 - BFM DICI Alpes du Sud (auto)
+#EXTINF:0,602 - BFM Business (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=897
+#EXTINF:0,607 - B Smart (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1427
+#EXTINF:0,608 - Le Média TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1649
+#EXTINF:0,609 - Le Figaro TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1698
+#EXTINF:0,626 - BFM DICI Alpes du Sud (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1361
-#EXTINF:0,337 - BFM Normandie (auto)
+#EXTINF:0,628 - BFM Grand Lille (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=826
+#EXTINF:0,629 - BFM Grand Littoral (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1302
+#EXTINF:0,631 - BFM Marseille Provence (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1499
+#EXTINF:0,632 - BFM Nice Côte d'Azur (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1501
+#EXTINF:0,633 - BFM Normandie (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1574
-#EXTINF:0,343 - France 24 Español (auto)
+#EXTINF:0,634 - BFM Toulon Var (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1500
+#EXTINF:0,650 - France 24 (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=739
+#EXTINF:0,653 - France 24 Español (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1710
-#EXTINF:0,346 - Euronews International (auto)
+#EXTINF:0,657 - Euronews (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=205
+#EXTINF:0,658 - Euronews International (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=949
-#EXTINF:0,354 - CNN International (auto)
+#EXTINF:0,668 - CNN International (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=323
-#EXTINF:0,355 - Fox News (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1073
-#EXTINF:0,357 - CNBC (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=208
-#EXTINF:0,358 - Al Jazeera International (auto)
+#EXTINF:0,669 - Al Jazeera International (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=494
-#EXTINF:0,361 - NHK World-Japan (auto)
+#EXTINF:0,672 - CNBC (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=208
+#EXTINF:0,674 - NHK World-Japan (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=812
-#EXTINF:0,372 - Private HD (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1668
-#EXTINF:0,375 - Vixen TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1495
-#EXTINF:0,377 - Dorcel TV Africa (auto)
+#EXTINF:0,676 - Global Africa Telesud (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1494
+#EXTINF:0,680 - Fox News (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1073
+#EXTINF:0,723 - Vibes TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1636
+#EXTINF:0,724 - Clubbing TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=767
+#EXTINF:0,725 - Madras FM TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1637
+#EXTINF:0,739 - RFM TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=623
+#EXTINF:0,741 - MCM TOP (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=622
+#EXTINF:0,742 - M6 Music (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=430
+#EXTINF:0,745 - TRACE Urban (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=228
+#EXTINF:0,747 - Mezzo (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=265
+#EXTINF:0,751 - TRACE Gospel (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1136
+#EXTINF:0,754 - TRACE Caribbean (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=769
+#EXTINF:0,755 - TRACE Latina (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1635
+#EXTINF:0,757 - TRACE Vanilla (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1634
+#EXTINF:0,773 - Stingray Classica (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=820
+#EXTINF:0,778 - BBlack Caribbean (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1583
+#EXTINF:0,779 - BBlack Africa (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1582
+#EXTINF:0,784 - 360 TuneBox (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1627
+#EXTINF:0,786 - Generations TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1305
+#EXTINF:0,811 - Dorcel TV Africa (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1493
-#EXTINF:0,382 - Reality Kings TV (auto)
+#EXTINF:0,825 - Reality Kings TV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1158
-#EXTINF:0,385 - EroX (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1628
-#EXTINF:0,386 - EroXXX (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1629
-#EXTINF:0,389 - Hustler HD (auto)
+#EXTINF:0,826 - Hustler HD (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1667
-#EXTINF:0,393 - Redlight HD (auto)
+#EXTINF:0,827 - Vixen TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1495
+#EXTINF:0,840 - EroX (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1628
+#EXTINF:0,841 - EroXXX (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1629
+#EXTINF:0,850 - Private HD (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1668
+#EXTINF:0,851 - Redlight HD (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1666
-#EXTINF:0,431 - Nina Novelas (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1296
-#EXTINF:0,437 - Reflet TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1744
-#EXTINF:0,438 - DRTV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1734
-#EXTINF:0,439 - Kalac TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1676
-#EXTINF:0,440 - Espace TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1677
-#EXTINF:0,441 - Guinée Fé (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1678
-#EXTINF:0,442 - Pulaagu (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1679
-#EXTINF:0,444 - A+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1232
-#EXTINF:0,457 - Mandeka (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1680
-#EXTINF:0,479 - Sharjah TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1551
-#EXTINF:0,480 - MEDI1TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=730
-#EXTINF:0,495 - Rotana HD+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1546
-#EXTINF:0,499 - Saudi TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1725
-#EXTINF:0,500 - Al Ekhbariya TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1726
-#EXTINF:0,501 - Sunnah TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1727
-#EXTINF:0,503 - TVN 24 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=794
-#EXTINF:0,522 - TeleMadrid (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1571
-#EXTINF:0,523 - Antena 3 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1101
-#EXTINF:0,524 - Atres Series (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1102
-#EXTINF:0,525 - All Flamenco (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1534
-#EXTINF:0,529 - Star TVE HD (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1293
-#EXTINF:0,530 - Real Madrid TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1572
-#EXTINF:0,538 - Canal 24 Horas (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=307
-#EXTINF:0,541 - TGCOM24 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1640
-#EXTINF:0,549 - Al Arabiya News Channel (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1092
-#EXTINF:0,551 - Asharq News (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1488
-#EXTINF:0,560 - Alaraby (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1385
-#EXTINF:0,568 - Saudi Quran (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1584
-#EXTINF:0,570 - Sky News Arabia (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1578
-#EXTINF:0,571 - Echorouk TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1160
-#EXTINF:0,572 - Echorouk News (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1366
-#EXTINF:0,580 - Gulli Bil Arabi (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1372
-#EXTINF:0,587 - PowerTürk TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=489
-#EXTINF:0,589 - TRT World (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1233
-#EXTINF:0,613 - Dizi (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1630
-#EXTINF:0,628 - SIC Noticias (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1038
-#EXTINF:0,648 - Lana TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1484
-#EXTINF:0,650 - Roya TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1483
-#EXTINF:0,652 - Oman TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1728
-#EXTINF:0,653 - Al Watania TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1729
-#EXTINF:0,668 - Rotana M+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1548
-#EXTINF:0,670 - ON TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1516
-#EXTINF:0,673 - DMC (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1517
-#EXTINF:0,678 - Rotana Kids (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1549
-#EXTINF:0,686 - Télé Maroc (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1519
-#EXTINF:0,692 - Rotana Cinema+ FR (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1543
-#EXTINF:0,693 - Rotana Aflam+ (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1547
-#EXTINF:0,699 - RTVI (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1739
-#EXTINF:0,706 - TV Rain (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1721
-#EXTINF:0,712 - Detective TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1720
-#EXTINF:0,719 - Mandarin TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1131
-#EXTINF:0,736 - KBS (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=761
-#EXTINF:0,745 - Shant Premium (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1507
-#EXTINF:0,746 - Shant Kids (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1506
-#EXTINF:0,748 - Shant Music (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1508
-#EXTINF:0,749 - Shant Serial (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1509
-#EXTINF:0,782 - NHK World Premium (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1650
-#EXTINF:0,900 - TVMonaco (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1647
-#EXTINF:0,901 - TV7 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=268
-#EXTINF:0,903 - TéléGrenoble (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=423
-#EXTINF:0,906 - TV8 Moselle-Est (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1740
-#EXTINF:0,907 - Télénantes (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=389
-#EXTINF:0,908 - Val de Loire TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=493
-#EXTINF:0,909 - MyTV Caraïbes (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1612
-#EXTINF:0,910 - 20 Minutes TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=689
-#EXTINF:0,912 - Lyon Capitale TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1712
-#EXTINF:0,914 - Wéo (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=832
-#EXTINF:0,915 - ILTV (auto)
+#EXTINF:0,903 - France 3 Alsace (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=280
+#EXTINF:0,904 - France 3 Aquitaine (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=284
+#EXTINF:0,905 - France 3 Auvergne (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=285
+#EXTINF:0,906 - France 3 Basse-Normandie (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=298
+#EXTINF:0,907 - France 3 Bourgogne (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=279
+#EXTINF:0,908 - France 3 Bretagne (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=286
+#EXTINF:0,909 - France 3 Centre (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=287
+#EXTINF:0,910 - France 3 Champagne-Ardenne (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=288
+#EXTINF:0,911 - France 3 Corse (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=289
+#EXTINF:0,912 - France 3 Côte-d'Azur (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=290
+#EXTINF:0,913 - France 3 Franche-Comté (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=291
+#EXTINF:0,914 - France 3 Haute-Normandie (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=297
+#EXTINF:0,915 - France 3 Languedoc-Roussillon (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=292
+#EXTINF:0,916 - France 3 Limousin (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=293
+#EXTINF:0,917 - France 3 Lorraine (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=294
+#EXTINF:0,918 - France 3 Midi-Pyrénées (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=295
+#EXTINF:0,920 - France 3 Nord-Pas-de-Calais (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=296
+#EXTINF:0,921 - France 3 Paris Ile-de-France (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=257
+#EXTINF:0,922 - France 3 Pays-de-Loire (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=299
+#EXTINF:0,923 - France 3 Picardie (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=300
+#EXTINF:0,924 - France 3 Poitou-Charentes (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=301
+#EXTINF:0,925 - France 3 Provence-Alpes-Côte d'Azur (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=302
+#EXTINF:0,926 - France 3 Rhône-Alpes (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=303
+#EXTINF:0,927 - France 3 national (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=258
+#EXTINF:0,932 - La Chaîne 32 (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1521
+#EXTINF:0,933 - ILTV (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1731
-#EXTINF:0,916 - ETV Guadeloupe (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1638
-#EXTINF:0,918 - TLC (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1360
-#EXTINF:0,924 - TV Vendée (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=964
-#EXTINF:0,927 - TVR (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1063
-#EXTINF:0,928 - Tébésud (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1064
-#EXTINF:0,929 - Tébéo (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1065
-#EXTINF:0,930 - Zitata (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1741
-#EXTINF:0,931 - Fusion TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1732
-#EXTINF:0,935 - Alpe d'Huez TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1653
-#EXTINF:0,937 - MATÉLÉ (auto)
+#EXTINF:0,934 - MATÉLÉ (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1165
-#EXTINF:0,938 - Angers TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1174
-#EXTINF:0,940 - Cannes Lérins TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1639
-#EXTINF:0,941 - Wéo Picardie (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1362
 #EXTINF:0,943 - Mosaik Cristal (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1646
-#EXTINF:0,944 - ASTV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1383
-#EXTINF:0,945 - Bip TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1533
-#EXTINF:0,947 - LMTv Sarthe (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1617
-#EXTINF:0,948 - Kanaldude (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1618
-#EXTINF:0,949 - Maurienne TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1463
-#EXTINF:0,950 - La Chaîne 32 (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1521
-#EXTINF:0,951 - 7ALimoges (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1552
-#EXTINF:0,952 - NA TV (auto)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1567
-#EXTINF:0,953 - Puissance Télévision (auto)
+#EXTINF:0,945 - TV8 Moselle-Est (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1740
+#EXTINF:0,948 - Puissance Télévision (auto)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1621
+#EXTINF:0,954 - Tébéo (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1065
+#EXTINF:0,956 - Tébésud (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1064
+#EXTINF:0,960 - TLC (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1360
+#EXTINF:0,969 - Maurienne TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1463
+#EXTINF:0,972 - NA TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1567
+#EXTINF:0,973 - 7ALimoges (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1552
+#EXTINF:0,975 - Kanaldude (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1618
+#EXTINF:0,985 - Cannes Lérins TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1639
+#EXTINF:0,986 - TVMonaco (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1647
+#EXTINF:0,1029 - Echorouk News (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1366
+#EXTINF:0,1030 - Echorouk TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1160
+#EXTINF:0,1066 - MEDI1TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=730
+#EXTINF:0,1068 - Arryadia (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=908
+#EXTINF:0,1087 - Télé Maroc (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1519
+#EXTINF:0,1132 - DMC (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1517
+#EXTINF:0,1136 - ON TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1516
+#EXTINF:0,1160 - Reflet TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1744
+#EXTINF:0,1165 - A+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1232
+#EXTINF:0,1171 - Nina Novelas (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1296
+#EXTINF:0,1182 - Pulaagu (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1679
+#EXTINF:0,1194 - DRTV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1734
+#EXTINF:0,1215 - Mandeka (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1680
+#EXTINF:0,1230 - Espace TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1677
+#EXTINF:0,1231 - Kalac TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1676
+#EXTINF:0,1232 - La Guinée Fé (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1678
+#EXTINF:0,1295 - Gulli Bil Arabi (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1372
+#EXTINF:0,1333 - PowerTürk TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=489
+#EXTINF:0,1336 - TRT World (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1233
+#EXTINF:0,1362 - Dizi (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1630
+#EXTINF:0,1374 - Al Arabiya News Channel (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1092
+#EXTINF:0,1375 - Al Ekhbariya TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1726
+#EXTINF:0,1376 - Asharq News (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1488
+#EXTINF:0,1377 - Saudi TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1725
+#EXTINF:0,1378 - Sunnah TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1727
+#EXTINF:0,1382 - Rotana Aflam+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1547
+#EXTINF:0,1384 - Rotana Cinéma+ FR (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1543
+#EXTINF:0,1387 - Rotana Kids (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1549
+#EXTINF:0,1391 - Rotana HD+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1546
+#EXTINF:0,1392 - Rotana M+ (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1548
+#EXTINF:0,1394 - Saudi Quran (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1584
+#EXTINF:0,1408 - Al Watania TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1729
+#EXTINF:0,1437 - Sharjah TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1551
+#EXTINF:0,1441 - Sky News Arabia (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1578
+#EXTINF:0,1455 - Roya TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1483
+#EXTINF:0,1459 - Al Araby TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1385
+#EXTINF:0,1475 - Lana TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1484
+#EXTINF:0,1483 - Oman TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1728
+#EXTINF:0,1523 - Antena 3 (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1101
+#EXTINF:0,1524 - Star TVE (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1293
+#EXTINF:0,1525 - Atres Series (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1102
+#EXTINF:0,1526 - Real Madrid TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1572
+#EXTINF:0,1527 - Telemadrid (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1571
+#EXTINF:0,1531 - All Flamenco (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1534
+#EXTINF:0,1534 - Canal 24 Horas (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=307
+#EXTINF:0,1607 - SIC Noticias (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1038
+#EXTINF:0,1641 - TGCOM24 (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1640
+#EXTINF:0,1669 - RTVI (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1739
+#EXTINF:0,1684 - Detective TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1720
+#EXTINF:0,1694 - TV Rain (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1721
+#EXTINF:0,1711 - Shant Premium (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1507
+#EXTINF:0,1712 - Shant Serial (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1509
+#EXTINF:0,1713 - Shant Kids (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1506
+#EXTINF:0,1714 - Shant Music (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1508
+#EXTINF:0,1785 - TVN 24 (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=794
+#EXTINF:0,1876 - Mandarin TV (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1131
+#EXTINF:0,1910 - KBS World (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=761
+#EXTINF:0,1914 - NHK World Premium (auto)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1650
