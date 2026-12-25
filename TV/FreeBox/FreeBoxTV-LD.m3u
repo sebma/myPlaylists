@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:0,2 - France 2 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=201&flavour=ld
-#EXTINF:0,3 - France 3 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=202&flavour=ld
 #EXTINF:0,7 - Arte (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=204&flavour=ld
 #EXTINF:0,8 - La Chaîne Parlementaire (bas débit)
@@ -13,7 +9,7 @@ rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1173&flavour=ld
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1751&flavour=ld
 #EXTINF:0,19 - NOVO19 (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1797&flavour=ld
-#EXTINF:0,21 - L'Equipe (bas débit)
+#EXTINF:0,21 - La chaîne L'Equipe (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=994&flavour=ld
 #EXTINF:0,23 - RMC Story (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=996&flavour=ld
@@ -21,653 +17,591 @@ rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=996&flavour=ld
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=997&flavour=ld
 #EXTINF:0,25 - RMC Life (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=998&flavour=ld
-#EXTINF:0,28 - Paris Première (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=213&flavour=ld
 #EXTINF:0,29 - RTL9 (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=210&flavour=ld
-#EXTINF:0,51 - AB1 (bas débit)
+#EXTINF:0,52 - AB1 (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=211&flavour=ld
-#EXTINF:0,53 - Téva (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=404&flavour=ld
-#EXTINF:0,57 - Warner TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1614&flavour=ld
-#EXTINF:0,64 - TLC (bas débit)
+#EXTINF:0,55 - TLC (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1615&flavour=ld
-#EXTINF:0,65 - Discovery Investigation (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1619&flavour=ld
-#EXTINF:0,66 - Discovery Channel (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1620&flavour=ld
-#EXTINF:0,71 - 13ème Rue (bas débit)
+#EXTINF:0,136 - AB1 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=211&flavour=ld
+#EXTINF:0,147 - 13ème Rue (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1655&flavour=ld
-#EXTINF:0,72 - SYFY (bas débit)
+#EXTINF:0,148 - SciFi (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1656&flavour=ld
-#EXTINF:0,73 - E! (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1657&flavour=ld
-#EXTINF:0,82 - Warner TV Next (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1163&flavour=ld
-#EXTINF:0,83 - M6 Music (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=430&flavour=ld
-#EXTINF:0,90 - Mangas (bas débit)
+#EXTINF:0,153 - Mangas (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=253&flavour=ld
-#EXTINF:0,91 - MGG TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1309&flavour=ld
-#EXTINF:0,94 - GONG (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1045&flavour=ld
-#EXTINF:0,97 - Comedy Central (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1318&flavour=ld
-#EXTINF:0,119 - Eurochannel (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=959&flavour=ld
-#EXTINF:0,120 - Drive-in Movie Channel (bas débit)
+#EXTINF:0,170 - Warner TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1614&flavour=ld
+#EXTINF:0,171 - Warner TV Next (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1163&flavour=ld
+#EXTINF:0,175 - Drive-in Movie Channel (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1295&flavour=ld
-#EXTINF:0,121 - Action (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=242&flavour=ld
-#EXTINF:0,124 - FilmBox Arthouse (bas débit)
+#EXTINF:0,176 - FilmBox+ Festival (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1622&flavour=ld
-#EXTINF:0,125 - Ciné Nanar+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1681&flavour=ld
-#EXTINF:0,126 - Ciné Western+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1682&flavour=ld
-#EXTINF:0,127 - Emotion'L+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1683&flavour=ld
-#EXTINF:0,128 - Fréquence Novelas+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1684&flavour=ld
-#EXTINF:0,129 - Scream'IN+ (bas débit)
+#EXTINF:0,177 - Eurochannel (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=959&flavour=ld
+#EXTINF:0,179 - Scream'IN+ (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1685&flavour=ld
-#EXTINF:0,148 - DreamWorks (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1654&flavour=ld
-#EXTINF:0,153 - TV Pitchoun (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1371&flavour=ld
-#EXTINF:0,154 - Pitchoun Kids Music (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1577&flavour=ld
-#EXTINF:0,157 - Duck TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1616&flavour=ld
-#EXTINF:0,160 - BFM 2 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1699&flavour=ld
-#EXTINF:0,161 - BFM Business (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=897&flavour=ld
-#EXTINF:0,163 - B Smart (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1427&flavour=ld
-#EXTINF:0,165 - Le Média TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1649&flavour=ld
-#EXTINF:0,170 - W-Sport (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1652&flavour=ld
-#EXTINF:0,171 - Gametoon (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1623&flavour=ld
-#EXTINF:0,173 - eClutch Live (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1736&flavour=ld
-#EXTINF:0,175 - Cheval TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1528&flavour=ld
-#EXTINF:0,177 - Horse TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1503&flavour=ld
-#EXTINF:0,178 - TRACE Sport Stars (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=965&flavour=ld
-#EXTINF:0,179 - AfterFoot TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1742&flavour=ld
-#EXTINF:0,180 - Automoto (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=222&flavour=ld
-#EXTINF:0,182 - Motorvision (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1127&flavour=ld
-#EXTINF:0,187 - Journal du Golf (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1569&flavour=ld
-#EXTINF:0,189 - Padel Time TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1669&flavour=ld
-#EXTINF:0,190 - Sport en France (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1370&flavour=ld
-#EXTINF:0,191 - Fuel TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1504&flavour=ld
-#EXTINF:0,192 - FastnFunBox (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1624&flavour=ld
-#EXTINF:0,198 - FightBox (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1625&flavour=ld
-#EXTINF:0,202 - Crime District (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1314&flavour=ld
-#EXTINF:0,203 - Le Figaro TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1698&flavour=ld
-#EXTINF:0,205 - Histoire TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=235&flavour=ld
-#EXTINF:0,206 - Toute l'Histoire (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=250&flavour=ld
-#EXTINF:0,207 - Science & Vie TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=251&flavour=ld
-#EXTINF:0,208 - Animaux (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=248&flavour=ld
-#EXTINF:0,209 - Trek (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=252&flavour=ld
-#EXTINF:0,210 - Imearth (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1538&flavour=ld
-#EXTINF:0,212 - Trotters TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1645&flavour=ld
-#EXTINF:0,216 - Chasse & Pêche (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=249&flavour=ld
-#EXTINF:0,218 - Telesud (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1494&flavour=ld
-#EXTINF:0,219 - Tahiti Nui (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1297&flavour=ld
-#EXTINF:0,220 - L'Esprit Sorcier TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1568&flavour=ld
-#EXTINF:0,221 - DocuBox (bas débit)
+#EXTINF:0,180 - Emotion'L+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1683&flavour=ld
+#EXTINF:0,181 - Ciné Nanar+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1681&flavour=ld
+#EXTINF:0,182 - Ciné Western+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1682&flavour=ld
+#EXTINF:0,183 - Fréquence Novelas+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1684&flavour=ld
+#EXTINF:0,185 - DocuBox (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1626&flavour=ld
-#EXTINF:0,231 - Tech & Co (bas débit)
+#EXTINF:0,202 - Sport en France (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1370&flavour=ld
+#EXTINF:0,203 - Journal du Golf (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1569&flavour=ld
+#EXTINF:0,229 - W-Sport (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1652&flavour=ld
+#EXTINF:0,275 - Fuel TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1504&flavour=ld
+#EXTINF:0,276 - Horse TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1503&flavour=ld
+#EXTINF:0,277 - eClutch Live (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1736&flavour=ld
+#EXTINF:0,278 - Motorvision (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1127&flavour=ld
+#EXTINF:0,280 - Padel Time TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1669&flavour=ld
+#EXTINF:0,288 - FightBox (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1625&flavour=ld
+#EXTINF:0,289 - FastnFunBox (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1624&flavour=ld
+#EXTINF:0,291 - Cheval TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1528&flavour=ld
+#EXTINF:0,373 - DreamWorks (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1654&flavour=ld
+#EXTINF:0,375 - TV Pitchoun (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1371&flavour=ld
+#EXTINF:0,376 - Pitchoun Kids Music (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1577&flavour=ld
+#EXTINF:0,377 - ducktv (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1616&flavour=ld
+#EXTINF:0,431 - Tech & Co (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1424&flavour=ld
-#EXTINF:0,232 - Auto Plus TV (bas débit)
+#EXTINF:0,436 - Auto Plus TV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1492&flavour=ld
-#EXTINF:0,234 - Marmiton TV (bas débit)
+#EXTINF:0,437 - Marmiton TV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1459&flavour=ld
-#EXTINF:0,238 - Men's Up TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=878&flavour=ld
-#EXTINF:0,239 - Top Santé TV (bas débit)
+#EXTINF:0,438 - Doctissimo TV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1461&flavour=ld
-#EXTINF:0,240 - Maison & Travaux TV (bas débit)
+#EXTINF:0,439 - Maison & Travaux TV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1541&flavour=ld
-#EXTINF:0,244 - Lucky Jack (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=891&flavour=ld
-#EXTINF:0,248 - EVTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1675&flavour=ld
-#EXTINF:0,249 - EMCI TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1711&flavour=ld
-#EXTINF:0,255 - Sqool TV (bas débit)
+#EXTINF:0,476 - Imearth (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1538&flavour=ld
+#EXTINF:0,479 - Sqool TV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1542&flavour=ld
-#EXTINF:0,256 - English Club TV (bas débit)
+#EXTINF:0,480 - EMCI TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1711&flavour=ld
+#EXTINF:0,481 - EVTV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1675&flavour=ld
+#EXTINF:0,524 - Men's Up TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=878&flavour=ld
+#EXTINF:0,525 - Lucky Jack (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=891&flavour=ld
+#EXTINF:0,527 - GONG (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1045&flavour=ld
+#EXTINF:0,529 - MGG TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1309&flavour=ld
+#EXTINF:0,530 - Comedy Central (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1318&flavour=ld
+#EXTINF:0,531 - TLC (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1615&flavour=ld
+#EXTINF:0,532 - Vasco (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1568&flavour=ld
+#EXTINF:0,533 - Trotters TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1645&flavour=ld
+#EXTINF:0,551 - Histoire TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=235&flavour=ld
+#EXTINF:0,554 - Bravo (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1657&flavour=ld
+#EXTINF:0,556 - Discovery Channel (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1620&flavour=ld
+#EXTINF:0,557 - Discovery Investigation (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1619&flavour=ld
+#EXTINF:0,559 - Crime District (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1314&flavour=ld
+#EXTINF:0,560 - Science & Vie TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=251&flavour=ld
+#EXTINF:0,561 - Chasse & Pêche (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=249&flavour=ld
+#EXTINF:0,562 - Trek (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=252&flavour=ld
+#EXTINF:0,567 - TRACE Sport Stars (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=965&flavour=ld
+#EXTINF:0,568 - Gametoon (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1623&flavour=ld
+#EXTINF:0,571 - English Club TV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1082&flavour=ld
-#EXTINF:0,266 - Stingray Classica (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=820&flavour=ld
-#EXTINF:0,274 - Clubbing TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=767&flavour=ld
-#EXTINF:0,275 - 360 TuneBox (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1627&flavour=ld
-#EXTINF:0,281 - MTV 90s (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1556&flavour=ld
-#EXTINF:0,282 - Club MTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1557&flavour=ld
-#EXTINF:0,284 - Generations TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1305&flavour=ld
-#EXTINF:0,288 - TRACE Kitoko (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1631&flavour=ld
-#EXTINF:0,289 - TRACE Teranga (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1632&flavour=ld
-#EXTINF:0,290 - TRACE Gospel (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1136&flavour=ld
-#EXTINF:0,291 - TRACE Ayiti (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1633&flavour=ld
-#EXTINF:0,292 - TRACE Toca (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1137&flavour=ld
-#EXTINF:0,293 - TRACE Vanilla (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1634&flavour=ld
-#EXTINF:0,294 - TRACE Latina (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1635&flavour=ld
-#EXTINF:0,295 - BBlack Africa (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1582&flavour=ld
-#EXTINF:0,296 - BBlack Caribbean (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1583&flavour=ld
-#EXTINF:0,297 - Madras FM TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1637&flavour=ld
-#EXTINF:0,298 - Vibes TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1636&flavour=ld
-#EXTINF:0,299 - Melody d'Afrique (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1306&flavour=ld
-#EXTINF:0,301 - France 3 national (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=258&flavour=ld
-#EXTINF:0,326 - France 3 NoA (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1315&flavour=ld
-#EXTINF:0,329 - BFM Grand Lille (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=826&flavour=ld
-#EXTINF:0,330 - BFM Grand Littoral (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1302&flavour=ld
-#EXTINF:0,331 - BFM Marseille Provence (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1499&flavour=ld
-#EXTINF:0,332 - BFM Nice Côte d'Azur (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1501&flavour=ld
-#EXTINF:0,333 - BFM Toulon Var (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1500&flavour=ld
-#EXTINF:0,334 - BFM DICI Alpes du Sud (bas débit)
+#EXTINF:0,602 - BFM Business (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=897&flavour=ld
+#EXTINF:0,607 - B Smart (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1427&flavour=ld
+#EXTINF:0,608 - Le Média TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1649&flavour=ld
+#EXTINF:0,609 - Le Figaro TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1698&flavour=ld
+#EXTINF:0,626 - BFM DICI Alpes du Sud (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1361&flavour=ld
-#EXTINF:0,335 - BFM DICI Haute Provence (bas débit)
+#EXTINF:0,627 - BFM DICI Haute Provence (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1066&flavour=ld
-#EXTINF:0,337 - BFM Normandie (bas débit)
+#EXTINF:0,628 - BFM Grand Lille (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=826&flavour=ld
+#EXTINF:0,629 - BFM Grand Littoral (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1302&flavour=ld
+#EXTINF:0,631 - BFM Marseille Provence (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1499&flavour=ld
+#EXTINF:0,632 - BFM Nice Côte d'Azur (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1501&flavour=ld
+#EXTINF:0,633 - BFM Normandie (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1574&flavour=ld
-#EXTINF:0,343 - France 24 Español (bas débit)
+#EXTINF:0,634 - BFM Toulon Var (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1500&flavour=ld
+#EXTINF:0,653 - France 24 Español (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1710&flavour=ld
-#EXTINF:0,355 - Fox News (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1073&flavour=ld
-#EXTINF:0,360 - i24 News (standard)
+#EXTINF:0,673 - i24 News (standard)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1048&flavour=ld
-#EXTINF:0,372 - Private HD (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1668&flavour=ld
-#EXTINF:0,375 - Vixen TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1495&flavour=ld
-#EXTINF:0,377 - Dorcel TV Africa (bas débit)
+#EXTINF:0,676 - Global Africa Telesud (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1494&flavour=ld
+#EXTINF:0,680 - Fox News (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1073&flavour=ld
+#EXTINF:0,723 - Vibes TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1636&flavour=ld
+#EXTINF:0,724 - Clubbing TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=767&flavour=ld
+#EXTINF:0,725 - Madras FM TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1637&flavour=ld
+#EXTINF:0,742 - M6 Music (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=430&flavour=ld
+#EXTINF:0,750 - TRACE Ayiti (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1633&flavour=ld
+#EXTINF:0,751 - TRACE Gospel (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1136&flavour=ld
+#EXTINF:0,752 - TRACE Toca (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1137&flavour=ld
+#EXTINF:0,755 - TRACE Latina (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1635&flavour=ld
+#EXTINF:0,756 - TRACE Kitoko (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1631&flavour=ld
+#EXTINF:0,757 - TRACE Vanilla (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1634&flavour=ld
+#EXTINF:0,758 - TRACE Teranga (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1632&flavour=ld
+#EXTINF:0,773 - Stingray Classica (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=820&flavour=ld
+#EXTINF:0,778 - BBlack Caribbean (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1583&flavour=ld
+#EXTINF:0,779 - BBlack Africa (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1582&flavour=ld
+#EXTINF:0,782 - Melody d'Afrique (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1306&flavour=ld
+#EXTINF:0,784 - 360 TuneBox (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1627&flavour=ld
+#EXTINF:0,786 - Generations TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1305&flavour=ld
+#EXTINF:0,811 - Dorcel TV Africa (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1493&flavour=ld
-#EXTINF:0,385 - EroX (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1628&flavour=ld
-#EXTINF:0,386 - EroXXX (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1629&flavour=ld
-#EXTINF:0,389 - Hustler HD (bas débit)
+#EXTINF:0,825 - Reality Kings TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1158&flavour=ld
+#EXTINF:0,826 - Hustler HD (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1667&flavour=ld
-#EXTINF:0,393 - Redlight HD (bas débit)
+#EXTINF:0,827 - Vixen TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1495&flavour=ld
+#EXTINF:0,840 - EroX (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1628&flavour=ld
+#EXTINF:0,841 - EroXXX (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1629&flavour=ld
+#EXTINF:0,850 - Private HD (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1668&flavour=ld
+#EXTINF:0,851 - Redlight HD (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1666&flavour=ld
-#EXTINF:0,428 - Noursat (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1069&flavour=ld
-#EXTINF:0,429 - Daystar (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1141&flavour=ld
-#EXTINF:0,431 - Nina Novelas (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1296&flavour=ld
-#EXTINF:0,432 - Arryadia (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=908&flavour=ld
-#EXTINF:0,436 - HLive (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1126&flavour=ld
-#EXTINF:0,437 - Reflet TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1744&flavour=ld
-#EXTINF:0,438 - DRTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1734&flavour=ld
-#EXTINF:0,439 - Kalac TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1676&flavour=ld
-#EXTINF:0,440 - Espace TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1677&flavour=ld
-#EXTINF:0,441 - Guinée Fé (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1678&flavour=ld
-#EXTINF:0,442 - Pulaagu (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1679&flavour=ld
-#EXTINF:0,443 - TVT (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1088&flavour=ld
-#EXTINF:0,445 - Sunu Yeuf (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1489&flavour=ld
-#EXTINF:0,446 - Maboke TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1558&flavour=ld
-#EXTINF:0,447 - NCI (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1469&flavour=ld
-#EXTINF:0,448 - Sen TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1087&flavour=ld
-#EXTINF:0,449 - CDirect (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1470&flavour=ld
-#EXTINF:0,455 - LMTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1641&flavour=ld
-#EXTINF:0,457 - Mandeka (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1680&flavour=ld
-#EXTINF:0,460 - Nollywood TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=800&flavour=ld
-#EXTINF:0,462 - Gabon Télévision (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=916&flavour=ld
-#EXTINF:0,463 - RTG (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=917&flavour=ld
-#EXTINF:0,464 - Ivoire TV Music (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1642&flavour=ld
-#EXTINF:0,468 - Nollywood TV Epic (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1374&flavour=ld
-#EXTINF:0,470 - SUD1ère (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1068&flavour=ld
-#EXTINF:0,471 - TVM (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1124&flavour=ld
-#EXTINF:0,472 - ORTC (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=888&flavour=ld
-#EXTINF:0,473 - MBC Sat (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1123&flavour=ld
-#EXTINF:0,474 - Télé Kréol (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1120&flavour=ld
-#EXTINF:0,476 - Cherifla TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1373&flavour=ld
-#EXTINF:0,477 - Novegasy (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1735&flavour=ld
-#EXTINF:0,479 - Sharjah TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1551&flavour=ld
-#EXTINF:0,482 - TV3 Algérie (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=943&flavour=ld
-#EXTINF:0,483 - TV4 Algérie (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=945&flavour=ld
-#EXTINF:0,484 - TV5 Algérie (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=944&flavour=ld
-#EXTINF:0,486 - Beur TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=225&flavour=ld
-#EXTINF:0,490 - Chada TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1643&flavour=ld
-#EXTINF:0,491 - Al Resalah (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=922&flavour=ld
-#EXTINF:0,492 - Rotana Comedy (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1094&flavour=ld
-#EXTINF:0,493 - Rotana Cinema (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=920&flavour=ld
-#EXTINF:0,494 - Rotana Clip (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=923&flavour=ld
-#EXTINF:0,495 - Rotana HD+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1546&flavour=ld
-#EXTINF:0,496 - Rotana Drama (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1095&flavour=ld
-#EXTINF:0,497 - Rotana Music Channel (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=924&flavour=ld
-#EXTINF:0,498 - Rotana Classic (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=925&flavour=ld
-#EXTINF:0,499 - Saudi TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1725&flavour=ld
-#EXTINF:0,500 - Al Ekhbariya TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1726&flavour=ld
-#EXTINF:0,501 - Sunnah TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1727&flavour=ld
-#EXTINF:0,514 - Arirang (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=894&flavour=ld
-#EXTINF:0,516 - Pro TV International (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=961&flavour=ld
-#EXTINF:0,522 - TeleMadrid (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1571&flavour=ld
-#EXTINF:0,523 - Antena 3 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1101&flavour=ld
-#EXTINF:0,524 - Atres Series (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1102&flavour=ld
-#EXTINF:0,525 - All Flamenco (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1534&flavour=ld
-#EXTINF:0,526 - TV3 CAT (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1104&flavour=ld
-#EXTINF:0,527 - Galicia TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1105&flavour=ld
-#EXTINF:0,528 - ETB Basque (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=371&flavour=ld
-#EXTINF:0,529 - Star TVE HD (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1293&flavour=ld
-#EXTINF:0,530 - Real Madrid TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1572&flavour=ld
-#EXTINF:0,541 - TGCOM24 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1640&flavour=ld
-#EXTINF:0,546 - Mediaset Italia (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=839&flavour=ld
-#EXTINF:0,549 - Al Arabiya News Channel (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1092&flavour=ld
-#EXTINF:0,551 - Asharq News (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1488&flavour=ld
-#EXTINF:0,552 - Tamazight TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1138&flavour=ld
-#EXTINF:0,553 - Al Magharibia (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1142&flavour=ld
-#EXTINF:0,554 - Euromed TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=838&flavour=ld
-#EXTINF:0,557 - Ulusal Kanal (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=914&flavour=ld
-#EXTINF:0,559 - Canal Atlas (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1139&flavour=ld
-#EXTINF:0,560 - Alaraby (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1385&flavour=ld
-#EXTINF:0,563 - Syria TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1579&flavour=ld
-#EXTINF:0,566 - Attessia TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1550&flavour=ld
-#EXTINF:0,568 - Saudi Quran (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1584&flavour=ld
-#EXTINF:0,570 - Sky News Arabia (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1578&flavour=ld
-#EXTINF:0,571 - Echorouk TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1160&flavour=ld
-#EXTINF:0,572 - Echorouk News (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1366&flavour=ld
-#EXTINF:0,573 - El Bilad (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1367&flavour=ld
-#EXTINF:0,576 - Nessma (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=957&flavour=ld
-#EXTINF:0,577 - Samira TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1132&flavour=ld
-#EXTINF:0,580 - Gulli Bil Arabi (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1372&flavour=ld
-#EXTINF:0,589 - TRT World (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1233&flavour=ld
-#EXTINF:0,591 - A Haber (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1709&flavour=ld
-#EXTINF:0,602 - A2 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1664&flavour=ld
-#EXTINF:0,612 - 360 (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=913&flavour=ld
-#EXTINF:0,613 - Dizi (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1630&flavour=ld
-#EXTINF:0,615 - Dizi Arabe (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1581&flavour=ld
-#EXTINF:0,618 - RTL (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=985&flavour=ld
-#EXTINF:0,619 - RTL2 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=986&flavour=ld
-#EXTINF:0,620 - Super RTL (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=987&flavour=ld
-#EXTINF:0,621 - RTL Nitro (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=988&flavour=ld
-#EXTINF:0,622 - Vox (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=989&flavour=ld
-#EXTINF:0,623 - ProSieben (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=990&flavour=ld
-#EXTINF:0,624 - Sat1 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=991&flavour=ld
-#EXTINF:0,625 - NTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=992&flavour=ld
-#EXTINF:0,626 - Welt (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1089&flavour=ld
-#EXTINF:0,628 - SIC Noticias (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1038&flavour=ld
-#EXTINF:0,629 - TVI Internacional (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1039&flavour=ld
-#EXTINF:0,630 - Correio da Manhã (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1573&flavour=ld
-#EXTINF:0,631 - A Bola TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1041&flavour=ld
-#EXTINF:0,635 - Canal Q (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1049&flavour=ld
-#EXTINF:0,639 - CTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1537&flavour=ld
-#EXTINF:0,640 - Nour Al Koddas (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1535&flavour=ld
-#EXTINF:0,641 - Sat 7 Arabic (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1536&flavour=ld
-#EXTINF:0,642 - Murr TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=843&flavour=ld
-#EXTINF:0,644 - NBN (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=844&flavour=ld
-#EXTINF:0,645 - LBC Sat (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1099&flavour=ld
-#EXTINF:0,646 - Al Jadeed (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=846&flavour=ld
-#EXTINF:0,648 - Lana TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1484&flavour=ld
-#EXTINF:0,649 - Télé Liban (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1485&flavour=ld
-#EXTINF:0,650 - Roya TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1483&flavour=ld
-#EXTINF:0,651 - Al Mayadeen (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1486&flavour=ld
-#EXTINF:0,652 - Oman TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1728&flavour=ld
-#EXTINF:0,653 - Al Watania TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1729&flavour=ld
-#EXTINF:0,654 - One MTV Lebanon (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1487&flavour=ld
-#EXTINF:0,655 - Al Nas (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1481&flavour=ld
-#EXTINF:0,656 - Al Rahma (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1479&flavour=ld
-#EXTINF:0,657 - Al Insen (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1482&flavour=ld
-#EXTINF:0,658 - Al Nada (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1480&flavour=ld
-#EXTINF:0,659 - Al Anis (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1465&flavour=ld
-#EXTINF:0,660 - Al Majd Documentary (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1467&flavour=ld
-#EXTINF:0,667 - Sudan TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1730&flavour=ld
-#EXTINF:0,668 - Rotana M+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1548&flavour=ld
-#EXTINF:0,669 - El Hiwar Ettounsi (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1133&flavour=ld
-#EXTINF:0,670 - ON TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1516&flavour=ld
-#EXTINF:0,671 - On Drama (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1518&flavour=ld
-#EXTINF:0,672 - Fix and Foxi (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1515&flavour=ld
-#EXTINF:0,673 - DMC (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1517&flavour=ld
-#EXTINF:0,674 - Hannibal TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1047&flavour=ld
-#EXTINF:0,675 - Carthage + (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1363&flavour=ld
-#EXTINF:0,676 - PNC Food (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1364&flavour=ld
-#EXTINF:0,677 - Al Rawda (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1229&flavour=ld
-#EXTINF:0,678 - Rotana Kids (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1549&flavour=ld
-#EXTINF:0,679 - Majid (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1231&flavour=ld
-#EXTINF:0,680 - Ennahar (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1070&flavour=ld
-#EXTINF:0,681 - DMC Drama (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1474&flavour=ld
-#EXTINF:0,682 - Watania Djazairia (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1473&flavour=ld
-#EXTINF:0,683 - Watania 2 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1472&flavour=ld
-#EXTINF:0,684 - Bahia TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1475&flavour=ld
-#EXTINF:0,685 - Telvza TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1476&flavour=ld
-#EXTINF:0,686 - Télé Maroc (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1519&flavour=ld
-#EXTINF:0,687 - ART Hekayat 2 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1520&flavour=ld
-#EXTINF:0,688 - ART Hekayat 1 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1477&flavour=ld
-#EXTINF:0,692 - Rotana Cinema+ FR (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1543&flavour=ld
-#EXTINF:0,693 - Rotana Aflam+ (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1547&flavour=ld
-#EXTINF:0,699 - RTVI (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1739&flavour=ld
-#EXTINF:0,700 - Freedom (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1713&flavour=ld
-#EXTINF:0,701 - Ost/West24 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1714&flavour=ld
-#EXTINF:0,702 - Svoboda News (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1715&flavour=ld
-#EXTINF:0,703 - Svoboda (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1716&flavour=ld
-#EXTINF:0,704 - Gordon Live (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1717&flavour=ld
-#EXTINF:0,705 - Belarus Tomorrow (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1718&flavour=ld
-#EXTINF:0,706 - TV Rain (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1721&flavour=ld
-#EXTINF:0,707 - Continent E Int. (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1745&flavour=ld
-#EXTINF:0,708 - Family TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1746&flavour=ld
-#EXTINF:0,709 - TV3 International (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1512&flavour=ld
-#EXTINF:0,710 - TNT Russia (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1724&flavour=ld
-#EXTINF:0,711 - Peretz (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1719&flavour=ld
-#EXTINF:0,712 - Detective TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1720&flavour=ld
-#EXTINF:0,713 - Tiji Russia (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1511&flavour=ld
-#EXTINF:0,714 - TeleBom/TeleDom (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1722&flavour=ld
-#EXTINF:0,715 - Kinomir (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1723&flavour=ld
-#EXTINF:0,719 - Mandarin TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1131&flavour=ld
-#EXTINF:0,742 - B4U Music (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=904&flavour=ld
-#EXTINF:0,745 - Shant Premium (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1507&flavour=ld
-#EXTINF:0,746 - Shant Kids (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1506&flavour=ld
-#EXTINF:0,748 - Shant Music (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1508&flavour=ld
-#EXTINF:0,749 - Shant Serial (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1509&flavour=ld
-#EXTINF:0,750 - Kentron TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1159&flavour=ld
-#EXTINF:0,782 - NHK World Premium (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1650&flavour=ld
-#EXTINF:0,799 - NTD Television (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=912&flavour=ld
-#EXTINF:0,900 - TVMonaco (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1647&flavour=ld
-#EXTINF:0,901 - TV7 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=268&flavour=ld
-#EXTINF:0,903 - TéléGrenoble (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=423&flavour=ld
-#EXTINF:0,906 - TV8 Moselle-Est (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1740&flavour=ld
-#EXTINF:0,907 - Télénantes (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=389&flavour=ld
-#EXTINF:0,908 - Val de Loire TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=493&flavour=ld
-#EXTINF:0,909 - MyTV Caraïbes (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1612&flavour=ld
-#EXTINF:0,912 - Lyon Capitale TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1712&flavour=ld
-#EXTINF:0,913 - TV78 (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=855&flavour=ld
-#EXTINF:0,914 - Wéo (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=832&flavour=ld
-#EXTINF:0,915 - ILTV (bas débit)
+#EXTINF:0,932 - La Chaîne 32 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1521&flavour=ld
+#EXTINF:0,933 - ILTV (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1731&flavour=ld
-#EXTINF:0,916 - ETV Guadeloupe (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1638&flavour=ld
-#EXTINF:0,917 - Canal 10 Guadeloupe (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=929&flavour=ld
-#EXTINF:0,918 - TLC (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1360&flavour=ld
-#EXTINF:0,920 - Moselle TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=907&flavour=ld
-#EXTINF:0,921 - Vosges TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=900&flavour=ld
-#EXTINF:0,923 - Maritima TV (standard)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=951&flavour=ld
-#EXTINF:0,924 - TV Vendée (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=964&flavour=ld
-#EXTINF:0,925 - Canal 32 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1000&flavour=ld
-#EXTINF:0,927 - TVR (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1063&flavour=ld
-#EXTINF:0,928 - Tébésud (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1064&flavour=ld
-#EXTINF:0,929 - Tébéo (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1065&flavour=ld
-#EXTINF:0,930 - Zitata (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1741&flavour=ld
-#EXTINF:0,931 - Fusion TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1732&flavour=ld
-#EXTINF:0,932 - Télé Antilles (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1084&flavour=ld
-#EXTINF:0,933 - TL7 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1108&flavour=ld
-#EXTINF:0,934 - TVPI (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1107&flavour=ld
-#EXTINF:0,935 - Alpe d'Huez TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1653&flavour=ld
-#EXTINF:0,937 - MATÉLÉ (bas débit)
+#EXTINF:0,934 - MATÉLÉ (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1165&flavour=ld
-#EXTINF:0,938 - Angers TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1174&flavour=ld
 #EXTINF:0,939 - Télé Bocal (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1220&flavour=ld
-#EXTINF:0,940 - Cannes Lérins TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1639&flavour=ld
-#EXTINF:0,941 - Wéo Picardie (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1362&flavour=ld
+#EXTINF:0,940 - TV78 (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=855&flavour=ld
 #EXTINF:0,943 - Mosaik Cristal (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1646&flavour=ld
-#EXTINF:0,944 - ASTV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1383&flavour=ld
-#EXTINF:0,945 - Bip TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1533&flavour=ld
-#EXTINF:0,946 - TéléPaese (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1502&flavour=ld
-#EXTINF:0,947 - LMTv Sarthe (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1617&flavour=ld
-#EXTINF:0,948 - Kanaldude (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1618&flavour=ld
-#EXTINF:0,949 - Maurienne TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1463&flavour=ld
-#EXTINF:0,950 - La Chaîne 32 (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1521&flavour=ld
-#EXTINF:0,951 - 7ALimoges (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1552&flavour=ld
-#EXTINF:0,952 - NA TV (bas débit)
-rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1567&flavour=ld
-#EXTINF:0,953 - Puissance Télévision (bas débit)
+#EXTINF:0,944 - Moselle TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=907&flavour=ld
+#EXTINF:0,945 - TV8 Moselle-Est (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1740&flavour=ld
+#EXTINF:0,946 - Vosges TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=900&flavour=ld
+#EXTINF:0,948 - Puissance Télévision (bas débit)
 rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1621&flavour=ld
+#EXTINF:0,954 - Tébéo (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1065&flavour=ld
+#EXTINF:0,956 - Tébésud (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1064&flavour=ld
+#EXTINF:0,960 - TLC (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1360&flavour=ld
+#EXTINF:0,966 - TL7 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1108&flavour=ld
+#EXTINF:0,969 - Maurienne TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1463&flavour=ld
+#EXTINF:0,972 - NA TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1567&flavour=ld
+#EXTINF:0,973 - 7ALimoges (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1552&flavour=ld
+#EXTINF:0,975 - Kanaldude (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1618&flavour=ld
+#EXTINF:0,981 - TéléPaese (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1502&flavour=ld
+#EXTINF:0,984 - Maritima TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=951&flavour=ld
+#EXTINF:0,985 - Cannes Lérins TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1639&flavour=ld
+#EXTINF:0,986 - TVMonaco (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1647&flavour=ld
+#EXTINF:0,988 - Télé Antilles (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1084&flavour=ld
+#EXTINF:0,990 - Canal 10 Guadeloupe (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=929&flavour=ld
+#EXTINF:0,996 - Télé Kréol (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1120&flavour=ld
+#EXTINF:0,1012 - Al Magharibia (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1142&flavour=ld
+#EXTINF:0,1013 - Beur TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=225&flavour=ld
+#EXTINF:0,1016 - TV3 Algérie (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=943&flavour=ld
+#EXTINF:0,1017 - TV4 Algérie (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=945&flavour=ld
+#EXTINF:0,1018 - TV5 Algérie (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=944&flavour=ld
+#EXTINF:0,1029 - Echorouk News (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1366&flavour=ld
+#EXTINF:0,1030 - Echorouk TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1160&flavour=ld
+#EXTINF:0,1031 - El Bilad (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1367&flavour=ld
+#EXTINF:0,1032 - Samira TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1132&flavour=ld
+#EXTINF:0,1034 - Bahia TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1475&flavour=ld
+#EXTINF:0,1035 - Ennahar TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1070&flavour=ld
+#EXTINF:0,1036 - Watania 2 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1472&flavour=ld
+#EXTINF:0,1037 - Watania Djazairia (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1473&flavour=ld
+#EXTINF:0,1067 - Canal Atlas (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1139&flavour=ld
+#EXTINF:0,1068 - Arryadia (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=908&flavour=ld
+#EXTINF:0,1071 - Tamazight TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1138&flavour=ld
+#EXTINF:0,1073 - Al Magharibia (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1142&flavour=ld
+#EXTINF:0,1085 - Chada TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1643&flavour=ld
+#EXTINF:0,1087 - Télé Maroc (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1519&flavour=ld
+#EXTINF:0,1109 - El Hiwar Ettounsi (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1133&flavour=ld
+#EXTINF:0,1110 - Attessia TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1550&flavour=ld
+#EXTINF:0,1111 - Hannibal TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1047&flavour=ld
+#EXTINF:0,1112 - Carthage + (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1363&flavour=ld
+#EXTINF:0,1113 - Telvza TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1476&flavour=ld
+#EXTINF:0,1115 - Nessma (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=957&flavour=ld
+#EXTINF:0,1117 - Al Insen (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1482&flavour=ld
+#EXTINF:0,1128 - Rotana Comedy (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1094&flavour=ld
+#EXTINF:0,1130 - ART Hekayat 1 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1477&flavour=ld
+#EXTINF:0,1131 - ART Hekayat 2 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1520&flavour=ld
+#EXTINF:0,1132 - DMC (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1517&flavour=ld
+#EXTINF:0,1133 - DMC Drama (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1474&flavour=ld
+#EXTINF:0,1135 - On Drama (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1518&flavour=ld
+#EXTINF:0,1136 - ON TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1516&flavour=ld
+#EXTINF:0,1137 - PNC Food (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1364&flavour=ld
+#EXTINF:0,1139 - Al Nada (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1480&flavour=ld
+#EXTINF:0,1140 - Al Nas (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1481&flavour=ld
+#EXTINF:0,1141 - Al Rahma (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1479&flavour=ld
+#EXTINF:0,1144 - CTV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1537&flavour=ld
+#EXTINF:0,1145 - Sat 7 Arabic (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1536&flavour=ld
+#EXTINF:0,1152 - Sudan TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1730&flavour=ld
+#EXTINF:0,1160 - Reflet TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1744&flavour=ld
+#EXTINF:0,1161 - SUD1ère (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1068&flavour=ld
+#EXTINF:0,1166 - Ivoire TV Music (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1642&flavour=ld
+#EXTINF:0,1167 - LMTV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1641&flavour=ld
+#EXTINF:0,1168 - NCI (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1469&flavour=ld
+#EXTINF:0,1171 - Nina Novelas (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1296&flavour=ld
+#EXTINF:0,1182 - Pulaagu (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1679&flavour=ld
+#EXTINF:0,1184 - Sen TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1087&flavour=ld
+#EXTINF:0,1185 - Sunu Yeuf (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1489&flavour=ld
+#EXTINF:0,1194 - DRTV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1734&flavour=ld
+#EXTINF:0,1199 - CDirect (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1470&flavour=ld
+#EXTINF:0,1200 - Maboke TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1558&flavour=ld
+#EXTINF:0,1214 - Cherifla TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1373&flavour=ld
+#EXTINF:0,1215 - Mandeka (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1680&flavour=ld
+#EXTINF:0,1230 - Espace TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1677&flavour=ld
+#EXTINF:0,1231 - Kalac TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1676&flavour=ld
+#EXTINF:0,1232 - La Guinée Fé (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1678&flavour=ld
+#EXTINF:0,1236 - Gabon Télévision (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=916&flavour=ld
+#EXTINF:0,1237 - RTG (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=917&flavour=ld
+#EXTINF:0,1241 - Nollywood TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=800&flavour=ld
+#EXTINF:0,1242 - Nollywood TV Epic (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1374&flavour=ld
+#EXTINF:0,1254 - TVT (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1088&flavour=ld
+#EXTINF:0,1258 - ORTC (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=888&flavour=ld
+#EXTINF:0,1262 - Novegasy (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1735&flavour=ld
+#EXTINF:0,1266 - TVM (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1124&flavour=ld
+#EXTINF:0,1270 - MBC Sat (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1123&flavour=ld
+#EXTINF:0,1294 - Al Rawda (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1229&flavour=ld
+#EXTINF:0,1295 - Gulli Bil Arabi (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1372&flavour=ld
+#EXTINF:0,1296 - Fix & Foxi (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1515&flavour=ld
+#EXTINF:0,1328 - 360 (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=913&flavour=ld
+#EXTINF:0,1329 - A Haber (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1709&flavour=ld
+#EXTINF:0,1336 - TRT World (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1233&flavour=ld
+#EXTINF:0,1338 - Ulusal Kanal (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=914&flavour=ld
+#EXTINF:0,1355 - A2 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1664&flavour=ld
+#EXTINF:0,1362 - Dizi (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1630&flavour=ld
+#EXTINF:0,1367 - Dizi Arabe (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1581&flavour=ld
+#EXTINF:0,1374 - Al Arabiya News Channel (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1092&flavour=ld
+#EXTINF:0,1375 - Al Ekhbariya TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1726&flavour=ld
+#EXTINF:0,1376 - Asharq News (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1488&flavour=ld
+#EXTINF:0,1377 - Saudi TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1725&flavour=ld
+#EXTINF:0,1378 - Sunnah TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1727&flavour=ld
+#EXTINF:0,1382 - Rotana Aflam+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1547&flavour=ld
+#EXTINF:0,1383 - Rotana Cinema (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=920&flavour=ld
+#EXTINF:0,1384 - Rotana Cinéma+ FR (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1543&flavour=ld
+#EXTINF:0,1385 - Rotana Classic (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=925&flavour=ld
+#EXTINF:0,1386 - Rotana Drama (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1095&flavour=ld
+#EXTINF:0,1387 - Rotana Kids (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1549&flavour=ld
+#EXTINF:0,1391 - Rotana HD+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1546&flavour=ld
+#EXTINF:0,1392 - Rotana M+ (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1548&flavour=ld
+#EXTINF:0,1394 - Saudi Quran (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1584&flavour=ld
+#EXTINF:0,1396 - Al Majd Documentary (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1467&flavour=ld
+#EXTINF:0,1408 - Al Watania TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1729&flavour=ld
+#EXTINF:0,1409 - Noursat (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1069&flavour=ld
+#EXTINF:0,1413 - Rotana Clip (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=923&flavour=ld
+#EXTINF:0,1414 - Rotana Music Channel (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=924&flavour=ld
+#EXTINF:0,1416 - Al Jadeed (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=846&flavour=ld
+#EXTINF:0,1417 - Al Mayadeen (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1486&flavour=ld
+#EXTINF:0,1418 - LBC Sat (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1099&flavour=ld
+#EXTINF:0,1419 - NBN (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=844&flavour=ld
+#EXTINF:0,1420 - One MTV Lebanon (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1487&flavour=ld
+#EXTINF:0,1422 - Télé Liban (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1485&flavour=ld
+#EXTINF:0,1424 - Murr TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=843&flavour=ld
+#EXTINF:0,1426 - Nour Al Koddas (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1535&flavour=ld
+#EXTINF:0,1437 - Sharjah TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1551&flavour=ld
+#EXTINF:0,1441 - Sky News Arabia (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1578&flavour=ld
+#EXTINF:0,1443 - Majid (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1231&flavour=ld
+#EXTINF:0,1455 - Roya TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1483&flavour=ld
+#EXTINF:0,1459 - Al Araby TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1385&flavour=ld
+#EXTINF:0,1466 - Al Resalah (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=922&flavour=ld
+#EXTINF:0,1470 - Syria TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1579&flavour=ld
+#EXTINF:0,1475 - Lana TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1484&flavour=ld
+#EXTINF:0,1483 - Oman TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1728&flavour=ld
+#EXTINF:0,1523 - Antena 3 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1101&flavour=ld
+#EXTINF:0,1524 - Star TVE (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1293&flavour=ld
+#EXTINF:0,1525 - Atres Series (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1102&flavour=ld
+#EXTINF:0,1526 - Real Madrid TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1572&flavour=ld
+#EXTINF:0,1527 - Telemadrid (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1571&flavour=ld
+#EXTINF:0,1528 - TV3 CAT (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1104&flavour=ld
+#EXTINF:0,1529 - Galicia TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1105&flavour=ld
+#EXTINF:0,1530 - ETB1ON (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=371&flavour=ld
+#EXTINF:0,1531 - All Flamenco (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1534&flavour=ld
+#EXTINF:0,1567 - RTL (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=985&flavour=ld
+#EXTINF:0,1568 - RTL2 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=986&flavour=ld
+#EXTINF:0,1569 - Super RTL (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=987&flavour=ld
+#EXTINF:0,1570 - RTL Nitro (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=988&flavour=ld
+#EXTINF:0,1571 - Vox (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=989&flavour=ld
+#EXTINF:0,1572 - ProSieben (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=990&flavour=ld
+#EXTINF:0,1573 - Sat1 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=991&flavour=ld
+#EXTINF:0,1574 - NTV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=992&flavour=ld
+#EXTINF:0,1575 - Welt (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1089&flavour=ld
+#EXTINF:0,1605 - TVI Internacional (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1039&flavour=ld
+#EXTINF:0,1606 - Correio da Manhã (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1573&flavour=ld
+#EXTINF:0,1607 - SIC Noticias (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1038&flavour=ld
+#EXTINF:0,1608 - A Bola TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1041&flavour=ld
+#EXTINF:0,1611 - Canal Q (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1049&flavour=ld
+#EXTINF:0,1640 - Mediaset Italia (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=839&flavour=ld
+#EXTINF:0,1641 - TGCOM24 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1640&flavour=ld
+#EXTINF:0,1668 - OstWest 24 (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1714&flavour=ld
+#EXTINF:0,1669 - RTVI (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1739&flavour=ld
+#EXTINF:0,1682 - Belarus Tomorrow (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1718&flavour=ld
+#EXTINF:0,1683 - Continent-E International (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1745&flavour=ld
+#EXTINF:0,1684 - Detective TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1720&flavour=ld
+#EXTINF:0,1685 - Family TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1746&flavour=ld
+#EXTINF:0,1686 - Gordon Live (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1717&flavour=ld
+#EXTINF:0,1687 - Kinomir (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1723&flavour=ld
+#EXTINF:0,1688 - Peretz (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1719&flavour=ld
+#EXTINF:0,1689 - Svoboda (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1716&flavour=ld
+#EXTINF:0,1690 - Svoboda News (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1715&flavour=ld
+#EXTINF:0,1691 - TeleBom/TeleDom (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1722&flavour=ld
+#EXTINF:0,1692 - Tiji Russia (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1511&flavour=ld
+#EXTINF:0,1693 - TNT Russia (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1724&flavour=ld
+#EXTINF:0,1694 - TV Rain (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1721&flavour=ld
+#EXTINF:0,1695 - TV-3 International (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1512&flavour=ld
+#EXTINF:0,1711 - Shant Premium (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1507&flavour=ld
+#EXTINF:0,1712 - Shant Serial (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1509&flavour=ld
+#EXTINF:0,1713 - Shant Kids (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1506&flavour=ld
+#EXTINF:0,1714 - Shant Music (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1508&flavour=ld
+#EXTINF:0,1792 - Freedom (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1713&flavour=ld
+#EXTINF:0,1802 - Pro TV International (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=961&flavour=ld
+#EXTINF:0,1869 - Euromed TV (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=838&flavour=ld
+#EXTINF:0,1876 - Mandarin TV (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1131&flavour=ld
+#EXTINF:0,1877 - New Tang Dynasty Television (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=912&flavour=ld
+#EXTINF:0,1906 - Arirang (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=894&flavour=ld
+#EXTINF:0,1914 - NHK World Premium (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1650&flavour=ld
+#EXTINF:0,1919 - B4U Music (standard)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=904&flavour=ld
+#EXTINF:0,1974 - HLIVE (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1126&flavour=ld
+#EXTINF:0,1978 - Daystar (bas débit)
+rtsp://mafreebox.freebox.fr/fbxtv_pub/stream?namespace=1&service=1141&flavour=ld
